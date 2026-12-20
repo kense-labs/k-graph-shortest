@@ -1,6 +1,6 @@
 # k-graph-shortest
 
-K0765 · 最短路径 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K0765 · 最短路径 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 非负权有向图 Dijkstra 最短路径引擎，拒绝负权边或越界节点，不可达返回明确标记。
 
@@ -11,7 +11,7 @@ K0765 · 最短路径 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import graph_shortest;`：
 
 ```sh
-k add kense-labs/k-graph-shortest --version "^0.1.0"
+k add kense-labs/k-graph-shortest --version "^0.1.1"
 k lock
 k audit
 ```
