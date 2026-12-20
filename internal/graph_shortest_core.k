@@ -1,4 +1,4 @@
-namespace core;
+namespace graph_shortest_core;
 
 import std;
 

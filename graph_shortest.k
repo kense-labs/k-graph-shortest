@@ -1,7 +1,7 @@
 namespace graph_shortest;
 
 import std;
-import .internal.core;
+import .internal.graph_shortest_core;
 
 struct PathResult {
     ok:        bool = false,
@@ -21,7 +21,7 @@ fn shortest_path(w: const i64[:], n: i64, src: i64, dst: i64) -> PathResult {
     if n <= 0 || n > 8 || w.len < 64 || src < 0 || src >= n || dst < 0 || dst >= n {
         return PathResult { ok: false, rc: 1, reachable: false, distance: -1 };
     }
-    if core::has_negative(w, n) {
+    if graph_shortest_core::has_negative(w, n) {
         return PathResult { ok: false, rc: 2, reachable: false, distance: -1 };
     }
     let inf: i64 = 1000000;
